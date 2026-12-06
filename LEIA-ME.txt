@@ -1,0 +1,13 @@
+CODEX PERLICA PARA WINDOWS
+
+Este pacote adiciona um papel de parede animado ao aplicativo oficial Codex da Microsoft Store. Ele nao funciona como app independente.
+
+Requisito: ter o Codex oficial da Microsoft Store instalado.
+
+INSTALACAO
+1. Extraia esta pasta para um local permanente. Se mudar a pasta depois, execute a instalacao novamente.
+2. Clique duas vezes em Instalar-Codex-Perlica.bat.
+3. Feche o Codex completamente e abra o atalho Codex Perlica criado na Area de Trabalho.
+4. Para os ajustes, use o atalho Codex Perlica Settings ou Ctrl+Alt+B.
+
+O instalador verifica o Codex e cria os atalhos. Ele nao inicia o Codex durante a instalacao.
