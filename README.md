@@ -1,11 +1,9 @@
 #codex-perlica
 cách sử dụng :
 
-b1: giải lén file và vào bên trong file đã giải lén nhấn chuột trái vào file đó và trọn phần terminal
+b1: giải lén file và vào bên trong file đã giải lén 
 
-b2: chạy dòng này là được
-
-    powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\install-windows.ps1
+b2: chạy file cho tên Instalar-Codex-Perlica
 
 b3 : làm song khởi dộng lại máy và tìm kiếm app có tên là codex Perlica và chọn vào app đó là được 
 
